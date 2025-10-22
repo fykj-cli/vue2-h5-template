@@ -1,0 +1,76 @@
+{
+  "name": "init-vue2",
+  "version": "1.0.0",
+  "description": "volunteer_pc based vue2 node16",
+  "author": "swain<guyd@fengyuntec.com>",
+  "private": true,
+  "scripts": {
+    "dev": "vue-cli-service serve --mode development",
+    "test": "vue-cli-service serve --mode test",
+    "prod": "vue-cli-service serve --mode production",
+    "build:dev": "vue-cli-service build --mode development",
+    "build:test": "vue-cli-service build --mode test",
+    "build:prod": "vue-cli-service build --mode production",
+    "lint": "vue-cli-service lint",
+    "f2elint-scan": "f2elint scan",
+    "f2elint-fix": "f2elint fix"
+  },
+  "dependencies": {
+    "@amap/amap-jsapi-loader": "^1.0.1",
+    "animate.css": "^4.1.1",
+    "axios": "^0.26.1",
+    "core-js": "^3.8.3",
+    "echarts": "^5.5.1",
+    "el-cascader-multi": "^1.1.8",
+    "element-ui": "^2.15.11",
+    "html2canvas": "^1.4.1",
+    "imagesloaded": "^5.0.0",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.2",
+    "qs": "^6.10.5",
+    "v-viewer": "^1.6.4",
+    "vue": "^2.6.14",
+    "vue-awesome-swiper": "^3.1.3",
+    "vue-cookie": "^1.1.4",
+    "vue-lazyload": "^1.2.6",
+    "vue-router": "^3.5.4",
+    "vue-video-player": "^5.0.2",
+    "vuex": "^3.6.2",
+    "vuex-persistedstate": "^4.1.0",
+    "wowjs": "^1.1.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@babel/eslint-parser": "^7.12.16",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-eslint": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "autoprefixer": "^10.4.13",
+    "bootstrap": "3.3.7",
+    "compression-webpack-plugin": "^10.0.0",
+    "eslint": "^7.32.0",
+    "eslint-plugin-vue": "^8.0.3",
+    "f2elint": "^2.2.1",
+    "is-mobile": "^3.1.1",
+    "jquery": "^3.7.0",
+    "sass": "^1.52.3",
+    "sass-loader": "^13.0.0",
+    "svg-sprite-loader": "^6.0.11",
+    "terser-webpack-plugin": "^5.3.3",
+    "vant": "^2.12.53",
+    "vue-animate-number": "^0.4.2",
+    "vue-template-compiler": "^2.6.14",
+    "weixin-js-sdk": "^1.6.0"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "f2elint commit-file-scan",
+      "commit-msg": "f2elint commit-msg-scan"
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

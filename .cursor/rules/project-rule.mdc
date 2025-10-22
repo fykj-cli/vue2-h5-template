@@ -1,0 +1,129 @@
+---
+alwaysApply: true
+---
+
+# 项目概述
+
+这是一个基于 Vue 2 的 H5 模板项目，名为 `init-vue2`。它旨在为移动端 Web 应用提供一个快速启动的基础架构。项目集成了多种常用的 UI 库（如 Element UI、Vant）、工具库（如 Axios、Lodash）以及一些特定功能（如地图、图表、视频播放等）。
+
+主要技术栈包括：
+- Vue 2.6.14
+- Vue Router 3.5.4
+- Vuex 3.6.2
+- Element UI 2.15.11
+- Vant 2.12.53
+- Axios 0.26.1
+- ECharts 5.5.1
+- Sass (SCSS)
+
+项目结构遵循典型的 Vue CLI 项目布局，包含 `src` 目录下的主要源代码、`public` 目录下的静态资源以及配置文件。
+
+# 构建与运行
+
+## 安装依赖
+```bash
+yarn install
+```
+
+## 开发环境运行
+```bash
+yarn dev
+```
+这将在开发模式下启动本地服务器，并在 `localhost:8080` 上提供热重载。
+
+## 测试环境运行
+```bash
+yarn test
+```
+
+## 生产环境运行
+```bash
+yarn prod
+```
+
+## 构建项目
+### 开发环境构建
+```bash
+yarn build:dev
+```
+
+### 测试环境构建
+```bash
+yarn build:test
+```
+
+### 生产环境构建
+```bash
+yarn build:prod
+```
+构建后的文件将输出到 `dist` 目录。
+
+# 开发规范
+
+## 代码风格
+- 使用 ESLint 进行代码检查 (`yarn lint`)。
+- 使用 F2E Lint 工具进行代码扫描和修复 (`yarn f2elint-scan`, `yarn f2elint-fix`)。
+- 遵循 Vue.js 官方推荐的编码规范。
+
+## 提交规范
+- 使用 Husky 钩子在提交前进行代码检查 (`pre-commit`) 和提交信息检查 (`commit-msg`)。
+
+## 目录结构
+```
+├── public/             # 静态资源目录
+├── src/                # 源代码目录
+│   ├── api/            # API 接口封装
+│   ├── assets/         # 静态资源（图片、样式等）
+│   ├── components/     # 公共组件
+│   ├── element-ui/     # Element UI 配置
+│   ├── icons/          # SVG 图标
+│   ├── router/         # 路由配置
+│   ├── store/          # Vuex 状态管理
+│   ├── utils/          # 工具函数
+│   ├── view/           # 页面视图
+│   ├── App.vue         # 根组件
+│   ── main.js          # 入口文件
+├── .editorconfig       # 编辑器配置
+├── .env.*              # 环境变量配置
+├── .eslintrc.js        # ESLint 配置
+├── babel.config.js     # Babel 配置
+├── commitlint.config.js # Commitlint 配置
+├── jsconfig.json       # JavaScript 配置
+├── package.json        # 项目依赖和脚本
+├── README.md           # 项目说明
+├── vue.config.js       # Vue CLI 配置
+└── yarn.lock           # Yarn 锁文件
+```
+
+## 样式处理
+- 使用 SCSS 作为 CSS 预处理器。
+- 全局变量定义在 `src/assets/scss/base/_variable.scss`。
+- 在 `vue.config.js` 中配置了全局 SCSS 变量的引入。
+
+## 路由管理
+- 使用 Vue Router 进行路由管理。
+- 路由配置在 `src/router/index.js`。
+- 支持路由元信息（如标题、keep-alive 等）。
+
+## 状态管理
+- 使用 Vuex 进行状态管理。
+- 状态模块化，分别定义在 `src/store/modules/` 目录下。
+- 使用 `vuex-persistedstate` 插件实现状态持久化。
+
+## 组件开发
+- 全局组件注册在 `src/components/index.js`。
+- 自定义组件放在 `src/components/` 目录下。
+
+## 图标处理
+- 使用 SVG Sprite Loader 处理 SVG 图标。
+- 图标文件放在 `src/icons/svg/` 目录下。
+- 图标组件在 `src/icons/index.js` 中注册。
+
+## API 请求
+- 使用 Axios 进行 HTTP 请求。
+- 请求和响应拦截器在 `src/api/axios.js` 中配置。
+- 封装了 GET 和 POST 请求方法。
+
+## 工具函数
+- 工具函数放在 `src/utils/` 目录下。
+- 包括 rem 适配、消息提示重置等功能。
